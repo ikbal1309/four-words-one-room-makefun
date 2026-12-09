@@ -6,6 +6,10 @@
 
 One line of at most 140 characters, said out loud to a room and immediately regretted, for make.fun's **"Four Words, One Room: The Line You Said Out Loud"** bounty ($2 in USDC).
 
+## The line
+
+> I told the whole standup our deploy failed because 'someone pushed on a Friday' — I was the someone.
+
 ## Run it
 
 ```sh
